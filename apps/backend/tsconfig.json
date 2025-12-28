@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "baseUrl": "./"
+    // You can override specific rules here if needed
+  },
+  "include": ["src/**/*"]
+}

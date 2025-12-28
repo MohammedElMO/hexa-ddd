@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "declaration": true,
+    "strict": true,             // <--- Enforce strict mode everywhere
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "experimentalDecorators": true, // Required for NestJS
+    "emitDecoratorMetadata": true,  // Required for NestJS
+    "baseUrl": ".",
+    "paths": {
+      "@repo/shared": ["packages/shared-dtos/src/index.ts"] // <--- KEY: IDE Magic
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}
